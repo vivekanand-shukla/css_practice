@@ -1,0 +1,67 @@
+     :root{
+        --primary-color:purple
+     }
+     
+     #heading{
+         color: green;
+        }
+        
+        #para1{
+           color: darkmagenta;
+        }
+        .heading2{
+            color: blueviolet;
+            font-weight: bolder;
+        }
+        a:hover{
+            color:greenyellow;
+            font-weight: 600px;
+        }
+        .container{
+               padding-left: 1rem;
+               padding-right: 1rem;
+        }
+        .centered-container{
+          max-width: 600px;
+          margin: auto;
+        } 
+        .link{
+            text-decoration: none;
+            color: white;
+        }
+        .link-primary{
+         border: 2px solid  var(--primary-color);
+            background-color: var(--primary-color);
+            border-radius: 0.5rem;
+            color: white;
+            padding: 10px;
+        }
+        .link-secondary{
+            border: 2px solid  var(--primary-color);
+            background-color: white;
+            border-radius: 0.5rem;
+            color: var(--primary-color);
+            padding: 10px;
+        }
+        .list-non-bullet{
+            list-style:none;
+        }
+        .list-item-inline{
+            display: inline;
+            padding:0rem 0.5rem;
+        }
+        .navigation{
+            background-color: var(--primary-color);
+            color:white;
+            padding: 1rem;
+        }
+        .nav-pills{
+            text-align: right;
+        }
+        .nav-brand{
+            font-weight:bold;
+        }
+        .link-ctive{
+
+            font-weight: 900;
+        }

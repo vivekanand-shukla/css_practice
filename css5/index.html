@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <div class="row">
+         <div  class="col"   > Lorem ipsum dolor sit.</div>
+         <div  class="col"   > Lorem ipsum dolor sit.</div>
+         <div  class="col"   > Lorem ipsum dolor sit.</div>
+         <div  class="col"   > Lorem ipsum dolor sit.</div>
+    </div>
+    <nav>
+        <ul class="cards">
+            <li class="nav  nev-items" style="flex-grow: 5;"  >Home</li>
+            <li class="nav  nev-items" >About</li>
+            <li class="nav  nev-items" >Products</li>
+            <li class="nav  nev-items" >Cart</li>
+        </ul>
+    </nav>
+    <div class="row">
+
+      
+        <div class="card "> 
+        <div > <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui animi aperiam atque quisquam laudantium.</p> </div>
+
+            <button>Lorem  more</button>
+        </div>
+       
+        <div class="card">
+        <div > <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui animi aperiam atque quisquam laudantium.</p> </div>
+        <button>Lorem  more</button>
+        </div>
+        <div  class="card">
+        <div> <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui animi aperiam atque quisquam laudantium. Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim, nostrum odio! Obcaecati. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus, itaque. Dolor, eveniet.</p> </div>
+        <button>Lorem  more</button>
+           </div>
+    </div>
+     <div class="alignrow">
+         <div  class="col"   > Lorem ipsum dolor sit.</div>
+         <div  class="col"   > Lorem ipsum dolor sit.</div>
+         <div  class="col"   > Lorem ipsum dolor sit.</div>
+         <div  class="col end"   > Lorem ipsum dolor sit.</div>
+    </div>
+  <style>
+    .row{
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+        height: 500px;
+        align-items: center;
+    }
+    .col{
+        border: 1px solid black;
+        background-color: aquamarine;
+        padding: 0.5rem;
+    }
+    .nav{
+        background-color: blanchedalmond;
+         border: 1px solid black;
+        padding: 0.5rem;
+    }
+    .nev-items{
+        list-style: none;
+        flex-grow: 2;
+       
+    }
+    .card{
+        border: 1px solid black;
+        max-width: 280px;
+        padding: 0.5rem;
+        border-radius: 5px ;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .cards{
+        display: flex;
+        gap: 3;
+        flex-wrap: wrap;
+    }
+    .alignrow{
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+        height: 400px;
+        align-items: center; 
+        border: 1px solid black;
+    }
+    .end{
+        align-self: end;
+    }
+  </style>
+</body>
+</html>

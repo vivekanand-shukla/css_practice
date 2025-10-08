@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div >
+        <form class="cf">
+            <div class="fg">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+            </div>
+            
+            <div class="fg">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+            </div>
+            
+            <div class="fg">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5"></textarea>
+            </div>
+            
+            <button type="submit" class="stb">Submit</button>
+        </form>
+    </div>
+
+
+
+    <div style="margin-top: 40px;">
+        <form class="login">
+            <h1 class="form-title">Login</h1>
+            
+            <div class="formg">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+            </div>
+            
+            <div class="formg">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password">
+            </div>
+            
+            <button type="submit" class="login-btn">Login</button>
+            
+            <a href="#" class="forgot-password">Forgot Password?</a>
+        </form>
+    </div>
+
+    <div  style="margin-top: 130px;" >
+        <div class="gallerywrapper">
+            <h1 class="gallery-title">Photo Gallery</h1>
+            
+            <nav class="nav-bar">
+                <a href="" class="nll active">All</a>
+                <a href="" class="nll">Nature</a>
+                <a href="" class="nll">Birds</a>
+                <a href="" class="nll">Animals</a>
+            </nav>
+            
+            <div class="photog">
+                <div class="phcard">
+                    <span class="plabel">Nature</span>
+                </div>
+                <div class="phcard">
+                    <span class="plabel">Birds</span>
+                </div>
+                <div class="phcard">
+                    <span class="plabel">Animals</span>
+                </div>
+              
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="pc">
+        <div class="cd">
+            <div class="bg">1 month Free</div>
+            <h2 class="pn">Basic Plan</h2>
+            <p class="pr">$9.99/mo</p>
+            
+            <hr class="lna"  >
+            <ul class="ft">
+                <li>Ad-free music listening</li>
+                <li>Download 10k songs/device</li>
+                <li>Login from 3 devices</li>
+            </ul>
+            <button class="bt">Sign Up</button>
+        </div>
+
+        <div class="cd">
+            <div class="bg">1 month Free</div>
+            <h2 class="pn">Pro Plan</h2>
+            <p class="pr">$19.99/mo</p>
+            <hr class="lna">
+            <ul class="ft">
+                <li>Ad-free music listening</li>
+                <li>Download 20k songs/device</li>
+                <li>Login from 5 devices</li>
+            </ul>
+            <button class="bt">Sign Up</button>
+        </div>
+
+        <div class="cd">
+            <div class="bg">1 month Free</div>
+            <h2 class="pn">Enterprise Plan</h2>
+            <p class="pr">$59.99/mo</p>
+            <hr class="lna">
+            <ul class="ft">
+                <li>Ad-free music listening</li>
+                <li>Download 40k songs/device</li>
+                <li>Login from unlimited devices</li>
+            </ul>
+            <button class="bt">Sign Up</button>
+        </div>
+    </div>
+
+
+
+    <div  style="margin:20px ;">
+        <div class="od">
+        
+            
+            <h1 class="tt">Review Order</h1>
+            
+            <div class="hd">
+                <span class="hm">ITEM</span>
+                <div class="hr">
+                    <span class="hq">QTY</span>
+                    <span class="ht">TOTAL</span>
+                </div>
+            </div>
+            <div style="display: flex; justify-content: space-between;">
+
+                <div class="ig"> 50 X 50</div>
+                <div class="ip">
+                    <span class="iq">1</span>
+                    <span class="ia">INR 999</span>
+                </div>
+            </div>
+            <div class="it">
+                 
+                <div class="im">
+                    
+                    <div class="">
+
+                        <p class="">Limited addition cactus print bag</p>
+                        <p class="">1 litre, green color</p>
+                    </div>
+                </div>
+               
+            </div>
+            
+            <div class="pr">
+                <div class="pb">
+                    <span>Subtotal</span>
+                    <span class="pv">INR 999</span>
+                </div>
+                <div class="pb">
+                    <span>GST</span>
+                    <span class="pv">INR 179</span>
+                </div>
+                <div class="pb gt">
+                    <span>Grand Total</span>
+                    <span class="pv">INR 1178</span>
+                </div>
+            </div>
+            
+            <button class="ob">PLACE ORDER</button>
+            
+            <p class="sc">Cart Secured by Razorpay</p>
+        </div>
+    </div>
+
+
+    <style>
+
+
+
+
+.cf {
+
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 3px;
+
+    border: 1px solid gray;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.fg {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.fg label {
+    font-size: 14px;
+    color: #333;
+    font-weight: normal;
+}
+
+.fg input,
+.fg textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+.fg input:focus,
+
+.fg textarea {
+   
+    min-height: 80px;
+}
+
+.stb {
+    padding: 12px;
+    background-color: #3a3a3a;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+
+
+
+
+
+    </style>
+
+    <style>
+        
+
+
+.login {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 4px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.199);
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.form-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.formg {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formg label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #000;
+    text-align: left;
+}
+
+.formg input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+
+
+
+
+.forgot-password {
+    color: #0d6efd;
+    font-size: 14px;
+    text-decoration: none;
+    margin-top: 5px;
+}
+
+    </style>
+    <style>
+
+
+.gallerywrapper {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 3px;
+    
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.gallery-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #000;
+    text-align: center;
+}
+
+.nav-bar {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.nll {
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #666;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 4px;
+    background-color: transparent;
+    transition: all 0.3s ease;
+}
+
+
+.nav-link:hover {
+    background-color: #e9ecef;
+    color: #333;
+}
+
+.nav-link.active:hover {
+    background-color: #0b5ed7;
+    color: white;
+}
+
+.photog {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.phcard {
+
+     width: 150px; 
+    height: 150px;
+    background-color: #d3d3d3;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    
+}
+.nll.active {
+    background-color: #0d6efd;
+    color: white;
+}
+
+
+.plabel {
+    font-size: 18px;
+    color: #c0c0c0;
+    font-weight: 500;
+}
+    </style>
+
+
+<style>
+
+
+
+
+.pc {
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.cd {
+    background-color: white;
+    padding: 30px;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(223, 222, 222);
+    border-radius: 2px;
+       box-shadow: 0 2px 10px rgba(80, 80, 80, 0.199);
+   
+}
+
+.bg {
+    border: 2px solid black;
+    padding: 5px 10px;
+    width: fit-content;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.pn {
+    font-size: 24px;
+    color: black;
+    margin-bottom: 10px;
+}
+
+.pr {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.lna {
+  
+  border: none;             
+  height: 1px;           
+  background-color: rgb(37, 37, 37);
+  margin: 10px 0;
+
+}
+
+.ft {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.ft li {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.bt {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 4px;
+    font-size: 15px;
+    cursor: pointer;
+    width: 50%;
+    border-radius: 4px;
+}
+
+
+</style>
+<style>
+   
+
+.oc {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.od {
+    background-color: white;
+    padding: 30px;
+    width: 400px;
+    border: 4px solid #1ac26e;
+    position: relative;
+}
+
+.cb {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    width: 35px;
+    height: 35px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.tt {
+    font-size: 28px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 25px;
+}
+
+.hd {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.hm {
+    color: black;
+}
+
+.hr {
+    display: flex;
+    gap: 50px;
+}
+
+.hq, .ht {
+    color: black;
+}
+
+.it {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+
+    margin-bottom: 20px;
+}
+
+.im {
+    display: flex;
+    gap: 15px;
+}
+
+.ig {
+    width: 60px;
+    height: 60px;
+    background-color: #f0f0f0;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:#8d8a8a;
+}
+
+.if {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.in {
+    font-size: 14px;
+    color: black;
+    font-weight: 500;
+}
+
+.id {
+    font-size: 12px;
+    color: #666;
+}
+
+.ip {
+    display: flex;
+    gap: 50px;
+    font-size: 14px;
+}
+
+.iq, .ia {
+    color: black;
+}
+
+.pr {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.pb {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: black;
+}
+
+.pb.gt {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.pv {
+    font-weight: 500;
+}
+
+.ob {
+    width: 100%;
+    background-color: #1ac26e;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+
+.sc {
+    text-align: center;
+    font-size: 13px;
+
+    font-style: italic;
+}
+</style>
+</body>
+</html>

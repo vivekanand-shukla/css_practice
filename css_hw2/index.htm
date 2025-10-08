@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <style>
+    /* Question 1 */
+    .q1 li {
+      font-weight: bold;
+      list-style-type: disc;
+    }
+    .q1 li:nth-child(2) {
+      margin-left: 30px;
+    }
+    .q1 li:nth-child(3) {
+      margin-left: 60px;
+    }
+
+    /* Question 2 */
+    .q2 {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .q2 div {
+      width: 100px;
+      height: 100px;
+      background-color: lightgray;
+      position: relative;
+    }
+    .q2 div:nth-child(2) {
+      top: 30px;
+    }
+    .q2 div:nth-child(3) {
+      top: 60px;
+    }
+
+    /* Question 3 */
+    .q3 {
+      width: 300px;
+      height: 300px;
+      background-color: lightgray;
+      position: relative;
+      padding: 5px ;
+    }
+    .q3 .inner {
+      width: 150px;
+      height: 150px;
+      background-color: lightpink;
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Question 4 */
+    .q4 {
+      border: 2px solid black;
+      display: flex;
+      gap: 0px;
+      padding: 0px;
+      margin-top: 20px;
+      width: 255px;
+      
+    }
+    .menu {
+      background-color: lightpink;
+      padding: 8px;
+      height: 14px;
+    }
+    .content {
+      background-color: lightgray;
+      width: 200px;
+      height: 300px;
+      padding: 0px;
+    }
+
+
+    .q5 {
+      border: 2px solid black;
+      display: flex;
+      gap: 5px;
+      padding: 0px;
+      margin-top: 20px;
+      width: 370px;
+    }
+    .q5 div {
+      background-color: lightgray;
+      width: 100px;
+      height: 100px;
+      padding: 10px;
+    }
+
+  
+  </style>
+</head>
+<body>
+
+
+  <ul class="q1">
+    <li>Item One</li>
+    <li>Item Two</li>
+    <li>Item Three</li>
+  </ul>
+
+
+  <div class="q2">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+
+
+  <div class="q3" style="margin-top: 80px;">
+    <div class="inner">This is a box.</div>
+  </div>
+
+
+  <div class="q4">
+    <div class="menu">Menu</div>
+    <div class="content">Content</div>
+  </div>
+
+
+  <div class="q5">
+    <div>menu 1</div>
+    <div>menu 2</div>
+    <div> menu 3</div>
+  </div>
+
+</body>
+</html>
