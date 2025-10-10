@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <style>
+   @media (max-width: 800px) {
+      body {
+        background-color: lightgray;
+      }
+    }
+
+    @media (min-width: 900px) {
+      h1 {
+        font-size: 30px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .sidebar {
+        display: none;
+      }
+    }
+
+    @media (min-height: 701px) {
+      p {
+        color: blue;
+      }
+    }
+
+    @media (min-width: 1001px) {
+      header {
+        background-color: green;
+      }
+    }
+
+    @media (max-height: 500px) {
+      body {
+        font-size: 12px;
+      }
+    }
+
+    @media (width: 1024px) {
+      footer {
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 399px) {
+      .container {
+        width: 80%;
+      }
+    }
+
+    @media (min-width: 600px) and (max-width: 900px) {
+      p {
+        font-size: 16px;
+      }
+    }
+
+    @media (min-width: 1000px) {
+      a {
+        color: orange;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Responsive Design Example</h1>
+  </header>
+
+  <div class="sidebar">This is a sidebar</div>
+
+  <div class="container">
+    <p>This paragraph text will change color or size based on screen size or height.</p>
+    <a href="">This is a sample link</a>
+  </div>
+
+  <footer>
+    This is the footer
+  </footer>
+</body>
+</html>
